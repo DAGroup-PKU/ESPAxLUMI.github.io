@@ -1,21 +1,192 @@
-<!doctype html>
-<html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><meta name="description" content="Think, organize and get things done with DAPA. Local inference, a connected agent workspace, your choice of models and clear control over tools."><meta name="theme-color" content="#f5f2eb"><meta property="og:title" content="DAPA — A personal assistant. On your terms."><meta property="og:description" content="Think, organize and get things done with DAPA. Local inference, a connected agent workspace, your choice of models and clear control over tools."><meta property="og:type" content="website"><meta property="og:image" content="https://dalybigas.github.io/LUMI-homepage/assets/dapa-icon.png"><title>DAPA — A personal assistant. On your terms.</title><link rel="icon" type="image/svg+xml" href="assets/dapa-icon.svg"><link rel="stylesheet" href="style.css?v=dapa-20261116"><link rel="alternate" hreflang="en" href="index.html"><link rel="alternate" hreflang="zh-CN" href="zh.html"></head>
-<body><a class="skip" href="#main">Skip to content</a>
-<header class="site-header"><a class="brand" href="index.html" aria-label="DAPA"><img src="assets/dapa-wordmark.svg" width="512" height="192" alt="DAPA"></a><nav aria-label="Main navigation"><a href="#experience">The experience</a><a href="#control">Your control</a><a href="research.html">LUMI research ↗</a></nav><a class="language" href="zh.html" lang="zh-CN" hreflang="zh-CN">中文</a><a class="nav-action" href="#start">Follow the project <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 12h14M13 6l6 6-6 6"/></svg></a></header>
-<main id="main"><section class="hero wrap"><div class="hero-top"><span class="eyebrow">A LITTLE MORE SPACE FOR WHAT MATTERS</span><span class="preview"><i></i>DEVELOPER PREVIEW</span></div><div class="hero-title"><h1>A personal assistant.<br><em>On your terms.</em></h1><div class="hero-art" aria-hidden="true"><svg viewBox="0 0 240 240"><g fill="none" stroke="currentColor" stroke-width="2"><ellipse cx="120" cy="120" rx="102" ry="35" transform="rotate(-35 120 120)"/><ellipse cx="120" cy="120" rx="102" ry="35" transform="rotate(25 120 120)"/><ellipse cx="120" cy="120" rx="102" ry="35" transform="rotate(85 120 120)"/><circle cx="120" cy="120" r="9" fill="currentColor"/></g></svg><span>LESS TO JUGGLE.<br>MORE ROOM TO THINK.</span></div></div><div class="hero-bottom"><p>From a thought to a plan. From a conversation to something done. DAPA brings your models, context and tools into a personal workspace.</p><div class="hero-actions"><a class="button red" href="#experience">Meet your assistant <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 12h14M13 6l6 6-6 6"/></svg></a><a class="quiet-link" href="#control">See how it works ↘</a></div></div><div class="hero-caption"><span>01 — DAPA</span><span>Local when you want it. Connected when you choose it.</span><span aria-hidden="true">↓</span></div></section>
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>ESPA &mdash; Edge Safe Personal Assistant</title>
+<meta name="description" content="ESPA: Edge Safe Personal Assistant.">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Caveat:wght@500;600;700&family=Newsreader:ital,opsz,wght@0,6..72,400;0,6..72,500;0,6..72,600;1,6..72,400;1,6..72,500&family=Inter:wght@400;500;600;700&family=JetBrains+Mono:wght@400;500;600&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="espa.css?v=espa1">
+</head>
+<body>
 
-<section class="experience" id="experience"><div class="wrap"><div class="section-heading"><div><span class="eyebrow">A LOOK INSIDE</span><h2>What’s on your mind?</h2></div><p>Choose a scenario. See how a conversation can become a useful next step.</p></div><div class="scenario-tabs" role="tablist" aria-label="Demo scenarios"><button role="tab" id="scenario-tab-0" aria-selected="true" aria-controls="scenario-panel" tabindex="0" data-scenario="0"><span>01</span>Make room in my day</button><button role="tab" id="scenario-tab-1" aria-selected="false" aria-controls="scenario-panel" tabindex="-1" data-scenario="1"><span>02</span>Make sense of research</button><button role="tab" id="scenario-tab-2" aria-selected="false" aria-controls="scenario-panel" tabindex="-1" data-scenario="2"><span>03</span>Keep the context</button></div>
-<div class="workspace" id="scenario-panel" role="tabpanel" aria-labelledby="scenario-tab-0"><div class="workspace-bar"><div class="window-dots" aria-hidden="true"><i></i><i></i><i></i></div><span>Example workspace</span><span class="workspace-mode"><i></i>CONNECTED WORKSPACE</span></div><div class="workspace-body"><aside class="workspace-sidebar"><img src="assets/dapa-wordmark.svg" width="512" height="192" alt="DAPA"><span class="workspace-label">Personal</span><div class="demo-nav"><span class="selected"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="m12 2 2.7 7.3L22 12l-7.3 2.7L12 22l-2.7-7.3L2 12l7.3-2.7Z"/></svg>Workspace</span><span class=""><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="6" y="6" width="12" height="12" rx="2"/><path d="M9 2v4m6-4v4M9 18v4m6-4v4M2 9h4m-4 6h4m12-6h4m-4 6h4"/></svg>Memory</span><span class=""><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M3 7V5h6l3 3h9v12H3Z"/></svg>Files</span><span class=""><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 4v16M4 12h16"/></svg>Tools</span></div><span class="workspace-label">YOUR AGENTS</span><span class="demo-agent active" data-agent="0"><i>✳</i>Daily planning</span><span class="demo-agent " data-agent="1"><i>◈</i>Research desk</span><span class="demo-agent " data-agent="2"><i>↗</i>Notes & ideas</span><span class="sidebar-bottom"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="5" y="10" width="14" height="11" rx="3"/><path d="M8 10V7a4 4 0 0 1 8 0v3m-4 4v3"/></svg>A space of your own</span></aside><div class="demo-conversation"><div class="conversation-heading"><span class="assistant-mark"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="m12 2 2.7 7.3L22 12l-7.3 2.7L12 22l-2.7-7.3L2 12l7.3-2.7Z"/></svg></span><strong>Your assistant</strong><span>···</span></div><div class="conversation-content" aria-live="polite"><p class="user-message" id="demo-prompt">Help me make a realistic plan for tomorrow.</p><div class="assistant-reply"><span class="small-mark"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="m12 2 2.7 7.3L22 12l-7.3 2.7L12 22l-2.7-7.3L2 12l7.3-2.7Z"/></svg></span><div><p id="demo-reply">Let’s make space for the work that matters. Here’s a draft you can adjust.</p><div class="task-preview"><span class="task-eyebrow"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M3 7V5h6l3 3h9v12H3Z"/></svg><span id="task-title">A calmer tomorrow</span></span><ul id="task-list"><li><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="m5 12 4 4L19 6"/></svg><span>09:00 · Focus on the main project</span></li><li><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="m5 12 4 4L19 6"/></svg><span>11:00 · Leave room for replies</span></li><li><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="m5 12 4 4L19 6"/></svg><span>14:00 · Review and make a next-step list</span></li></ul><span class="draft-tag">DRAFT · READY FOR REVIEW</span></div></div></div></div><div class="demo-composer"><span><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 4v16M4 12h16"/></svg></span><span>What would you like to work on?</span><span class="composer-send">↑</span></div></div><aside class="approval-panel"><span class="approval-icon"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="5" y="10" width="14" height="11" rx="3"/><path d="M8 10V7a4 4 0 0 1 8 0v3m-4 4v3"/></svg></span><span class="eyebrow">YOUR CALL</span><h3>Before a tool takes action</h3><p>Review the request, then choose what happens next.</p><button id="demo-approve" class="button ink">Approve example <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="m5 12 4 4L19 6"/></svg></button><button id="demo-deny" class="quiet-button">Keep as draft</button><div class="approval-result" id="approval-result" role="status"></div></aside></div></div><p class="demo-caption">Interactive illustration · no live AI or external actions</p></div></section>
+<header class="hero">
+  <div class="wrap">
+    <!-- Title is a placeholder for now. -->
+    <h1>
+      <span class="title-kicker">ESPA:</span>
+      <span class="title-method">Edge Safe Personal Assistant</span>
+    </h1>
 
-<section class="features wrap"><div class="feature-heading"><span class="eyebrow">MORE THAN A PLACE TO CHAT</span><h2>Make space for<br><em>the next step.</em></h2></div><div class="feature-rows"><article class="feature-row"><span class="feature-number">01</span><div><span class="feature-tag">Tasks & agents</span><h3>Turn ideas into work.</h3><p>Give agents tasks, follow their progress, and review the result. Conversation, files and tool activity belong in the same workspace.</p></div><span class="feature-arrow" aria-hidden="true">↗</span></article><article class="feature-row"><span class="feature-number">02</span><div><span class="feature-tag">Memory & skills</span><h3>Keep the useful context.</h3><p>Use workspace memory and reusable skills to carry relevant context forward. Review what you keep as your work changes.</p></div><span class="feature-arrow" aria-hidden="true">↗</span></article><article class="feature-row"><span class="feature-number">03</span><div><span class="feature-tag">Apps & approvals</span><h3>Bring your tools along.</h3><p>Connect the apps and services your work needs. Tool permissions and approval controls help you decide what an agent can do.</p></div><span class="feature-arrow" aria-hidden="true">↗</span></article></div></section>
+    <!-- Authors: to be added. -->
+    <p class="authors"></p>
+    <ul class="affils"></ul>
 
-<section class="control" id="control"><div class="wrap control-grid"><div><span class="eyebrow">A CHOICE YOU CAN SEE</span><h2>Your data.<br>Your boundaries.</h2><p class="control-intro">DAPA gives local inference and the connected workspace distinct places to run.</p><div class="mode-tabs" role="tablist" aria-label="Operating mode"><button role="tab" id="local-tab" aria-controls="mode-panel" aria-selected="true" data-mode="local"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="6" y="6" width="12" height="12" rx="2"/><path d="M9 2v4m6-4v4M9 18v4m6-4v4M2 9h4m-4 6h4m12-6h4m-4 6h4"/></svg>On your device</button><button role="tab" id="service-tab" aria-controls="mode-panel" aria-selected="false" tabindex="-1" data-mode="service"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 4v16M4 12h16"/></svg>Connected workspace</button></div><div id="mode-panel" role="tabpanel" aria-labelledby="local-tab"><h3 id="mode-title">Your model. Your machine.</h3><p id="mode-text">Run a compatible model in the native client. Once the model is downloaded and ready, local conversations can work offline.</p><ul id="mode-list"><li><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="m5 12 4 4L19 6"/></svg>Compatible on-device inference</li><li><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="m5 12 4 4L19 6"/></svg>Local conversations and files</li><li><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="m5 12 4 4L19 6"/></svg>No automatic forwarding to a service session</li></ul><p class="mode-foot" id="mode-foot">Model availability and performance depend on your device and selected runtime.</p></div></div><div class="boundary-visual"><div class="device-drawing"><div class="device-screen"><span class="device-eyebrow" id="device-eyebrow">YOUR DEVICE</span><img src="assets/dapa-wordmark.svg" width="512" height="192" alt="DAPA"><div class="model-chip"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="6" y="6" width="12" height="12" rx="2"/><path d="M9 2v4m6-4v4M9 18v4m6-4v4M2 9h4m-4 6h4m12-6h4m-4 6h4"/></svg><span id="device-model">LOCAL MODEL</span></div><span class="device-data">Chats · files · context</span></div><div class="device-foot"></div></div><div class="boundary-label"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="5" y="10" width="14" height="11" rx="3"/><path d="M8 10V7a4 4 0 0 1 8 0v3m-4 4v3"/></svg><span>Separate sessions. No automatic handoff.</span></div><div class="control-motto">Choose when to connect.<br>Choose what comes along.</div></div></div></section>
+    <nav class="links">
+      <a class="btn btn-primary" href="./" aria-current="page">Project Page</a>
+    </nav>
+  </div>
+</header>
 
-<section class="providers wrap"><div class="section-heading"><div><span class="eyebrow">ROOM FOR YOUR CHOICE</span><h2>An assistant shouldn’t<br>choose your model for you.</h2></div><p>The connected workspace offers seven connection options. Bring provider credentials or connect a compatible endpoint, including a local LUMI service.</p></div><div class="provider-list"><span><small>01</small>OpenAI</span><span><small>02</small>Claude</span><span><small>03</small>DeepSeek</span><span><small>04</small>OpenAI-compatible</span><span><small>05</small>GLM5.3</span><span><small>06</small>Qwen</span><span><small>07</small>LUMI-backend</span></div><p class="section-note">Connection options, not a claim that every model runs on every device. A LUMI service must be running and configured before it can be used.</p></section>
+<nav class="tocbar">
+  <div class="wrap toc">
+    <a href="#film">Video</a>
+    <a href="#demos">Use cases</a>
+    <a href="#abstract">Abstract</a>
+    <a href="#method">Method</a>
+    <a href="#data">Data</a>
+    <a href="#results">Comparison</a>
+    <a href="#acknowledgements">Acknowledgements</a>
+    <a href="#cite">Citation</a>
+  </div>
+</nav>
 
-<section class="lumi-section wrap"><div class="lumi-copy"><span class="eyebrow">THE RESEARCH CONTINUES</span><h2>More possibility.<br>Closer to home.</h2><p>LUMI explores how larger models can run on personal hardware. DAPA gives that work a place in everyday use through a compatible model service.</p><p class="section-note">Performance depends on the model, memory budget and workload. Explore the measurements and their conditions.</p><a class="text-link" href="research.html">Explore LUMI research <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 12h14M13 6l6 6-6 6"/></svg></a></div><div class="lumi-art" aria-label="An abstract model, memory and hardware illustration"><span class="lumi-tag">LUMI × DAGROUP</span><div class="memory-stack"><div class="stack-layer layer-one"><span>MODEL</span><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i></div><div class="stack-layer layer-two"><span>MEMORY</span><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i></div><div class="stack-layer layer-three"><span>YOUR HARDWARE</span><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="6" y="6" width="12" height="12" rx="2"/><path d="M9 2v4m6-4v4M9 18v4m6-4v4M2 9h4m-4 6h4m12-6h4m-4 6h4"/></svg></div></div><span class="art-caption">Larger possibilities. Personal hardware.</span></div></section>
+<main>
 
-<section class="faq wrap"><div><span class="eyebrow">A FEW THINGS TO KNOW</span><h2>Clear from the start.</h2></div><div><details><summary>Is DAPA available to download?<span aria-hidden="true">+</span></summary><p>DAPA is currently a development preview. This site does not offer a public installer yet. Follow the project repository for updates and availability.</p></details><details><summary>Does everything run locally?<span aria-hidden="true">+</span></summary><p>The native local mode runs compatible models on your device. The connected workspace uses your configured server and providers. Features such as external integrations require the relevant network connection and permissions.</p></details><details><summary>Does switching modes upload my local history?<span aria-hidden="true">+</span></summary><p>The two modes have separate sessions. Native local messages, memories, files and credentials are not automatically forwarded to the connected service.</p></details><details><summary>Can I use my own model service?<span aria-hidden="true">+</span></summary><p>Yes. The connected workspace supports an OpenAI-compatible connection and a LUMI-backend option. Configure the endpoint, actual model ID and authentication required by your service.</p></details><details><summary>What about iPhone?<span aria-hidden="true">+</span></summary><p>An iPhone client is in development. This page does not represent an App Store release or a verified public iPhone distribution.</p></details><details><summary>Will LUMI always make a model faster?<span aria-hidden="true">+</span></summary><p>No. Some techniques help larger models fit into available memory; speed depends on the model and workload. The research page separates measured results, experimental features and their limitations.</p></details></div></section>
-<section class="closing" id="start"><div class="wrap"><span class="eyebrow">DAPA — DEVELOPER PREVIEW</span><h2>Make a little more<br><em>room for yourself.</em></h2><p>A personal workspace for the way you think, work and choose.</p><div><a class="button red" href="https://github.com/DALYBIGAS/LUMI-homepage" target="_blank" rel="noopener noreferrer">Follow the project <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 12h14M13 6l6 6-6 6"/></svg></a><a class="quiet-link" href="#experience">Explore the demo ↗</a></div></div><span class="closing-word" aria-hidden="true">DAPA</span></section></main>
-<footer class="wrap"><div><a class="brand" href="#main"><img src="assets/dapa-wordmark.svg" width="512" height="192" alt="DAPA"></a><span>Personal AI, on your terms.</span></div><div class="footer-links"><a href="research.html">LUMI research ↗</a><a href="zh.html">中文</a><a href="#main">Back to top ↑</a></div><div class="footer-bottom"><span>DAPA · DAGroup · 2026</span><p>Preview interactions run only in this page. They do not connect to a DAPA account, model, calendar or tool.</p></div></footer>
-<script id="demo-content" type="application/json">{"lang":"en","title":"DAPA — A personal assistant. On your terms.","description":"Think, organize and get things done with DAPA. Local inference, a connected agent workspace, your choice of models and clear control over tools.","nav":["The experience","Your control","LUMI research"],"language":"中文","other":"zh.html","research":"research.html","preview":"DEVELOPER PREVIEW","eyebrow":"A LITTLE MORE SPACE FOR WHAT MATTERS","hero":"A personal assistant.\u003cbr>\u003cem>On your terms.\u003c/em>","intro":"From a thought to a plan. From a conversation to something done. DAPA brings your models, context and tools into a personal workspace.","cta":"Meet your assistant","secondary":"See how it works","heroNote":"Local when you want it. Connected when you choose it.","aside":"LESS TO JUGGLE.\u003cbr>MORE ROOM TO THINK.","demoLabel":"A LOOK INSIDE","demoTitle":"What’s on your mind?","demoIntro":"Choose a scenario. See how a conversation can become a useful next step.","scenarios":["Make room in my day","Make sense of research","Keep the context"],"sample":"Interactive illustration · no live AI or external actions","personal":"Personal","assistant":"Your assistant","agents":["Daily planning","Research desk","Notes & ideas"],"menu":["Workspace","Memory","Files","Tools"],"example":"Example workspace","connected":"CONNECTED WORKSPACE","input":"What would you like to work on?","demoPrompt":["Help me make a realistic plan for tomorrow.","Turn these notes into a clear research brief.","Keep the preferences I want to use next time."],"demoReply":["Let’s make space for the work that matters. Here’s a draft you can adjust.","I’ll organize the ideas, separate evidence from open questions, and leave a brief you can review.","Useful context should stay useful. Here’s a memory you can review before keeping it."],"taskTitles":["A calmer tomorrow","From notes to a brief","A little less repeating"],"tasks":[["09:00 · Focus on the main project","11:00 · Leave room for replies","14:00 · Review and make a next-step list"],["Bring the relevant notes together","Outline findings and open questions","Review the brief before sharing"],["Prefer concise, structured summaries","Keep project context in the workspace","Review or update saved context"]],"approval":"YOUR CALL","approveTitle":"Before a tool takes action","approveText":"Review the request, then choose what happens next.","approve":"Approve example","deny":"Keep as draft","approved":"Example approved. Nothing was sent.","denied":"Kept as a draft. Nothing was sent.","featuresLabel":"MORE THAN A PLACE TO CHAT","featuresTitle":"Make space for\u003cbr>\u003cem>the next step.\u003c/em>","features":[["01","Turn ideas into work.","Give agents tasks, follow their progress, and review the result. Conversation, files and tool activity belong in the same workspace.","Tasks & agents"],["02","Keep the useful context.","Use workspace memory and reusable skills to carry relevant context forward. Review what you keep as your work changes.","Memory & skills"],["03","Bring your tools along.","Connect the apps and services your work needs. Tool permissions and approval controls help you decide what an agent can do.","Apps & approvals"]],"modesLabel":"A CHOICE YOU CAN SEE","modesTitle":"Your data.\u003cbr>Your boundaries.","modesIntro":"DAPA gives local inference and the connected workspace distinct places to run.","local":"On your device","service":"Connected workspace","localTitle":"Your model. Your machine.","localText":"Run a compatible model in the native client. Once the model is downloaded and ready, local conversations can work offline.","localItems":["Compatible on-device inference","Local conversations and files","No automatic forwarding to a service session"],"localFoot":"Model availability and performance depend on your device and selected runtime.","serviceTitle":"More tools. Explicit connections.","serviceText":"Use agents, memory, tasks and integrations through your configured DAPA server. That server can run on your Mac or on infrastructure you choose.","serviceItems":["Your configured model endpoints","Tools with approval controls","A separate session and data boundary"],"serviceFoot":"Connected providers receive the data needed for the features you enable.","deviceTitle":"YOUR DEVICE","deviceModel":"LOCAL MODEL","deviceData":"Chats · files · context","boundary":"Separate sessions. No automatic handoff.","providerLabel":"ROOM FOR YOUR CHOICE","providerTitle":"An assistant shouldn’t\u003cbr>choose your model for you.","providerText":"The connected workspace offers seven connection options. Bring provider credentials or connect a compatible endpoint, including a local LUMI service.","providerNote":"Connection options, not a claim that every model runs on every device. A LUMI service must be running and configured before it can be used.","lumiLabel":"THE RESEARCH CONTINUES","lumiTitle":"More possibility.\u003cbr>Closer to home.","lumiText":"LUMI explores how larger models can run on personal hardware. DAPA gives that work a place in everyday use through a compatible model service.","lumiSmall":"Performance depends on the model, memory budget and workload. Explore the measurements and their conditions.","lumiCta":"Explore LUMI research","lumiTag":"LUMI × DAGROUP","lumiDiagram":["MODEL","MEMORY","YOUR HARDWARE"],"faqLabel":"A FEW THINGS TO KNOW","faqTitle":"Clear from the start.","faqs":[["Is DAPA available to download?","DAPA is currently a development preview. This site does not offer a public installer yet. Follow the project repository for updates and availability."],["Does everything run locally?","The native local mode runs compatible models on your device. The connected workspace uses your configured server and providers. Features such as external integrations require the relevant network connection and permissions."],["Does switching modes upload my local history?","The two modes have separate sessions. Native local messages, memories, files and credentials are not automatically forwarded to the connected service."],["Can I use my own model service?","Yes. The connected workspace supports an OpenAI-compatible connection and a LUMI-backend option. Configure the endpoint, actual model ID and authentication required by your service."],["What about iPhone?","An iPhone client is in development. This page does not represent an App Store release or a verified public iPhone distribution."],["Will LUMI always make a model faster?","No. Some techniques help larger models fit into available memory; speed depends on the model and workload. The research page separates measured results, experimental features and their limitations."]],"closing":"Make a little more\u003cbr>\u003cem>room for yourself.\u003c/em>","closingText":"A personal workspace for the way you think, work and choose.","project":"Follow the project","backDemo":"Explore the demo","footer":"Personal AI, on your terms.","copyright":"DAPA · DAGroup · 2026","demoDisclaimer":"Preview interactions run only in this page. They do not connect to a DAPA account, model, calendar or tool.","backTop":"Back to top"}</script><script src="app.js?v=dapa-20261116" defer></script></body></html>
+<section class="wrap section promo-section" id="film">
+  <div class="h2row"><span class="h2num">01</span><h2>Video overview</h2></div>
+  <figure class="promo-frame">
+    <video controls playsinline preload="metadata" aria-label="Video overview of ESPA">
+      <source src="assets/videos/espa_demo_en.mp4?v=en9#t=0.1" type="video/mp4">
+      Your browser does not support embedded MP4 video.
+    </video>
+  </figure>
+</section>
+
+<section class="wrap section" id="demos">
+  <div class="h2row"><span class="h2num">02</span><h2>Use cases</h2></div>
+  <p class="section-intro">
+    Recorded in the ESPA macOS app with an on-device model. Clips are sped up;
+    the speed badge on each card is real time divided by clip length.
+  </p>
+  <div class="grid">
+
+    <article class="card">
+      <div class="card-head">
+        <h3 class="card-title">Choose a local model</h3>
+        <span class="card-capability">On-device model</span>
+        <span class="card-meta">10 s &middot; 2&times;</span>
+      </div>
+      <video muted loop playsinline controls preload="metadata">
+        <source src="assets/videos/use-cases/S01_choose_model.mp4#t=0.1" type="video/mp4">
+      </video>
+      <p class="card-desc">Pick the model ESPA runs on your machine, here
+        <b>DeepSeek V4.1 Flash 763B (2-bit)</b> with local inference.</p>
+    </article>
+
+    <article class="card">
+      <div class="card-head">
+        <h3 class="card-title">Write an email locally</h3>
+        <span class="card-capability">Local generation</span>
+        <span class="card-meta">11 s &middot; 6&times;</span>
+      </div>
+      <video muted loop playsinline controls preload="metadata">
+        <source src="assets/videos/use-cases/S02_local_email.mp4#t=0.1" type="video/mp4">
+      </video>
+      <p class="card-desc">Web Search off: the draft is written on-device and every entry in the
+        transfer log reads <b>Local</b>. 76 tokens at 15 tok/s.</p>
+    </article>
+
+    <article class="card">
+      <div class="card-head">
+        <h3 class="card-title">Search Hugging Face Daily Papers</h3>
+        <span class="card-capability">Web search</span>
+        <span class="card-meta">9 s &middot; 2&times;</span>
+      </div>
+      <video muted loop playsinline controls preload="metadata">
+        <source src="assets/videos/use-cases/S03_daily_papers.mp4#t=0.1" type="video/mp4">
+      </video>
+      <p class="card-desc">With Web Search on, ESPA makes <b>one request and one response</b> and
+        returns three paper excerpts with their upvote counts.</p>
+    </article>
+
+    <article class="card">
+      <div class="card-head">
+        <h3 class="card-title">Detect and hide sensitive data</h3>
+        <span class="card-capability">Privacy</span>
+        <span class="card-meta">10 s &middot; 3&times;</span>
+      </div>
+      <video muted loop playsinline controls preload="metadata">
+        <source src="assets/videos/use-cases/S04_privacy.mp4#t=0.1" type="video/mp4">
+      </video>
+      <p class="card-desc">ESPA finds a phone number, an ID number and an API key in the message
+        and hides them. <b>All values shown are fictitious.</b></p>
+    </article>
+
+    <article class="card">
+      <div class="card-head">
+        <h3 class="card-title">The Sensitive toggle, up close</h3>
+        <span class="card-capability">Privacy</span>
+        <span class="card-meta">9 s &middot; close-up</span>
+      </div>
+      <video muted loop playsinline controls preload="metadata">
+        <source src="assets/videos/use-cases/S04b_sensitive_toggle_closeup.mp4#t=0.1" type="video/mp4">
+      </video>
+      <p class="card-desc">Switch between <b>hidden</b> and <b>highlighted</b> views of the
+        sensitive spans ESPA detected.</p>
+    </article>
+
+    <article class="card">
+      <div class="card-head">
+        <h3 class="card-title">Write Python code locally</h3>
+        <span class="card-capability">Local generation</span>
+        <span class="card-meta">10 s &middot; 8&times;</span>
+      </div>
+      <video muted loop playsinline controls preload="metadata">
+        <source src="assets/videos/use-cases/S05_local_code.mp4#t=0.1" type="video/mp4">
+      </video>
+      <p class="card-desc">A Python program generated entirely on-device:
+        <b>532 tokens at 14 tok/s</b>.</p>
+    </article>
+
+  </div>
+</section>
+
+<section class="wrap section" id="abstract">
+  <div class="h2row"><span class="h2num">03</span><h2>Abstract</h2></div>
+  <p class="placeholder">To be added</p>
+</section>
+
+<section class="wrap section" id="method">
+  <div class="h2row"><span class="h2num">04</span><h2>Method</h2></div>
+  <p class="placeholder">To be added</p>
+</section>
+
+<section class="wrap section" id="data">
+  <div class="h2row"><span class="h2num">05</span><h2>Construction of data</h2></div>
+  <p class="placeholder">To be added</p>
+</section>
+
+<section class="wrap section" id="results">
+  <div class="h2row"><span class="h2num">06</span><h2>Comparison</h2></div>
+  <p class="placeholder">To be added</p>
+</section>
+
+<section class="wrap section" id="acknowledgements">
+  <div class="h2row"><span class="h2num">07</span><h2>Acknowledgements</h2></div>
+  <p class="placeholder">To be added</p>
+</section>
+
+<section class="wrap section" id="cite">
+  <div class="h2row"><span class="h2num">08</span><h2>Citation</h2></div>
+  <p class="placeholder">To be added</p>
+</section>
+
+</main>
+
+<footer class="wrap">
+  <p>ESPA &middot; DAGroup &middot; 2026</p>
+</footer>
+
+<script>
+  // Highlight the card whose clip is playing.
+  document.querySelectorAll('.card video').forEach(function (v) {
+    var card = v.closest('.card');
+    v.addEventListener('play', function () { card.classList.add('playing'); });
+    v.addEventListener('pause', function () { card.classList.remove('playing'); });
+  });
+</script>
+</body>
+</html>
