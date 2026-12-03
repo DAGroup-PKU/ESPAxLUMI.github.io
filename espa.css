@@ -68,6 +68,9 @@ body {
   margin: 0 auto 32px;
   letter-spacing: -.018em;
   text-wrap: balance;
+  /* Both full names share one size, small enough for the longer LUMI name
+     to fit on one line on a wide screen. */
+  --name-size: .8em;
 }
 
 .hero h1 span { display: block; }
@@ -80,7 +83,7 @@ body {
 
 .hero h1 .title-method {
   margin-top: -.01em;
-  font-size: 1.06em;
+  font-size: var(--name-size);
   background: linear-gradient(92deg, #1d3f66 8%, #2f6ea8 50%, #2a8a7a 92%);
   -webkit-background-clip: text;
   background-clip: text;
@@ -94,12 +97,11 @@ body {
   color: var(--ink-faint);
 }
 
-/* LUMI line: same script as the title, smaller, and a teal-first gradient so
-   it reads as the layer under ESPA rather than a second product name. */
+/* LUMI line: same script and size as the ESPA line; the teal-first gradient
+   tells the two full names apart. */
 .hero h1 .title-backend {
-  margin-top: .14em;
-  font-size: .64em;
-  line-height: 1.05;
+  margin-top: .06em;
+  font-size: var(--name-size);
   background: linear-gradient(92deg, #2a8a7a 8%, #2f6ea8 55%, #1d3f66 96%);
   -webkit-background-clip: text;
   background-clip: text;
