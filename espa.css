@@ -92,7 +92,7 @@ body {
 .hero h1 .title-method {
   margin-top: -.01em;
   font-size: var(--name-size);
-  background: linear-gradient(92deg, #23407a 6%, #2f6ea8 50%, #1f8fa6 94%);
+  background: linear-gradient(92deg, #2c3e70 6%, #3f6aa0 55%, #5a8fb4 96%);
   -webkit-background-clip: text;
   background-clip: text;
   color: transparent;
@@ -110,7 +110,7 @@ body {
 .hero h1 .title-backend {
   margin-top: .06em;
   font-size: var(--name-size);
-  background: linear-gradient(92deg, #9e2f2a 6%, #cc5a26 50%, #d4861c 94%);
+  background: linear-gradient(92deg, #8a2f3c 6%, #b4553f 55%, #c88d55 96%);
   -webkit-background-clip: text;
   background-clip: text;
   color: transparent;
@@ -146,7 +146,7 @@ body {
   text-transform: uppercase;
 }
 
-.role-backend .role-tag { color: #c0521f; }
+.role-backend .role-tag { color: #b4553f; }
 
 .role-name {
   font-family: var(--title-script);
