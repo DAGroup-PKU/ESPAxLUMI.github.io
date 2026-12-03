@@ -150,20 +150,8 @@ body {
 
 .role-text { font-size: 13.5px; line-height: 1.45; color: var(--ink-soft); }
 
-.role-link {
-  align-self: center;
-  flex: none;
-  font-family: var(--display);
-  font-style: italic;
-  font-size: 15px;
-  color: var(--ink-faint);
-}
-
-.role-link::after { content: " \2192"; font-style: normal; }
-
 @media (max-width: 660px) {
-  .roles { flex-direction: column; gap: 8px; }
-  .role-link::after { content: " \2193"; }
+  .roles { flex-direction: column; gap: 10px; }
 }
 
 /* Authors and affiliations are left empty for now; the blocks keep their
