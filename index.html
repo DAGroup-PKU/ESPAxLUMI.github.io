@@ -3,12 +3,12 @@
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
-<title>ESPA &mdash; Edge Safe Personal Assistant, powered by LUMI</title>
-<meta name="description" content="ESPA: Edge Safe Personal Assistant, powered by LUMI (Local Ultra-Large Model Inference).">
+<title>ESPA &times; LUMI &mdash; Edge Safe Personal Assistant &middot; Local Ultra-Large Model Inference</title>
+<meta name="description" content="ESPA &times; LUMI: ESPA (Edge Safe Personal Assistant) is the assistant you use; LUMI (Local Ultra-Large Model Inference) is the backend that runs ultra-large models on your own machine.">
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 <link href="https://fonts.googleapis.com/css2?family=Caveat:wght@500;600;700&family=Newsreader:ital,opsz,wght@0,6..72,400;0,6..72,500;0,6..72,600;1,6..72,400;1,6..72,500&family=Inter:wght@400;500;600;700&family=JetBrains+Mono:wght@400;500;600&display=swap" rel="stylesheet">
-<link rel="stylesheet" href="espa.css?v=espa6">
+<link rel="stylesheet" href="espa.css?v=espa7">
 </head>
 <body>
 
@@ -16,10 +16,25 @@
   <div class="wrap">
     <!-- Title is a placeholder for now. -->
     <h1>
-      <span class="title-kicker">ESPA:</span>
+      <span class="title-kicker">ESPA <span class="title-x">&times;</span> LUMI</span>
       <span class="title-method">Edge Safe Personal Assistant</span>
+      <span class="title-backend">Local Ultra-Large Model Inference</span>
     </h1>
-    <p class="title-sub">powered by <b>LUMI</b> <span class="title-sub-sep">&middot;</span> Local Ultra-Large Model Inference</p>
+
+    <!-- ESPA is the front end people use; LUMI is the inference backend under it. -->
+    <div class="roles">
+      <div class="role">
+        <span class="role-tag">Front end</span>
+        <span class="role-name">ESPA</span>
+        <span class="role-text">The edge-first, privacy-aware assistant you work with</span>
+      </div>
+      <span class="role-link" aria-hidden="true">runs on</span>
+      <div class="role role-backend">
+        <span class="role-tag">Backend</span>
+        <span class="role-name">LUMI</span>
+        <span class="role-text">Accelerated inference that runs ultra-large models on your own machine</span>
+      </div>
+    </div>
 
     <!-- Authors: to be added. -->
     <p class="authors"></p>
@@ -204,7 +219,7 @@
 </main>
 
 <footer class="wrap">
-  <p>ESPA &middot; LUMI &middot; DAGroup &middot; 2026</p>
+  <p>ESPA &times; LUMI &middot; DAGroup &middot; 2026</p>
 </footer>
 
 <script>
