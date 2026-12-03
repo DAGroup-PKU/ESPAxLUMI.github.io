@@ -210,6 +210,8 @@ body {
 
 .btn:hover { border-color: var(--accent); color: var(--accent); background: var(--accent-soft); }
 .btn[aria-disabled="true"] { opacity: .35; pointer-events: none; }
+.btn-icon { display: inline-flex; align-items: center; gap: 8px; }
+.btn-icon svg { flex: none; }
 .btn-primary { background: var(--accent-deep); border-color: var(--accent-deep); color: #fff; }
 .btn-primary:hover { background: #1c4a75; border-color: #1c4a75; color: #fff; }
 
