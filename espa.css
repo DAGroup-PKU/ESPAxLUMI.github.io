@@ -166,6 +166,10 @@ body {
   min-height: 1.85em;
 }
 
+/* While they are empty, take no space so the buttons sit right under the
+   role cards. */
+.authors:empty, .affils:empty { display: none; }
+
 .authors sup { font-size: 11px; font-weight: 600; color: var(--accent); margin-left: 2px; }
 
 .affils {
