@@ -348,6 +348,23 @@ h2 {
 .rb-item h3 { margin: 0 0 6px; font-size: 15px; }
 .rb-item p { margin: 0; font-size: 13.5px; line-height: 1.6; color: var(--ink-soft); }
 
+/* LUMI + RBA results */
+.rba-results { margin: 52px auto 0; max-width: 960px; }
+.rba-results-title { margin: 0 0 8px; font-family: var(--display); font-weight: 500; font-size: clamp(20px, 2vw, 24px); }
+.rba-results-intro { margin: 0 auto 24px; max-width: 720px; color: var(--ink-soft); font-size: 15px; line-height: 1.7; }
+.rba-figure {
+  margin: 0 0 20px;
+  padding: 22px 26px 16px;
+  background: var(--card);
+  border: 1px solid var(--line);
+  border-radius: var(--radius);
+  text-align: left;
+}
+.rba-figure figcaption { margin-bottom: 14px; padding-bottom: 12px; border-bottom: 1px solid var(--line-soft); }
+.rba-figure figcaption strong { display: block; font-size: 18px; color: var(--ink); }
+.rba-figure figcaption span { display: block; margin-top: 4px; font-size: 13px; color: var(--ink-faint); }
+.rba-chart { display: block; width: 100%; height: auto; }
+
 @media (max-width: 900px) { .rb-grid { grid-template-columns: repeat(2, minmax(0, 1fr)); } }
 @media (max-width: 560px) { .rb-grid { grid-template-columns: 1fr; } }
 

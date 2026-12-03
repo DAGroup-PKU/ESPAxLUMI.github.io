@@ -8,7 +8,7 @@
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 <link href="https://fonts.googleapis.com/css2?family=Caveat:wght@500;600;700&family=Newsreader:ital,opsz,wght@0,6..72,400;0,6..72,500;0,6..72,600;1,6..72,400;1,6..72,500&family=Inter:wght@400;500;600;700&family=JetBrains+Mono:wght@400;500;600&display=swap" rel="stylesheet">
-<link rel="stylesheet" href="espa.css?v=espa14">
+<link rel="stylesheet" href="espa.css?v=espa15">
 </head>
 <body>
 
@@ -233,6 +233,131 @@
       <h3>Write and review</h3>
       <p>Draft sections from your results and review claims against the evidence before you share them.</p>
     </div>
+  </div>
+
+  <div class="rba-results">
+    <h3 class="rba-results-title">Early results: LUMI + RBA</h3>
+    <p class="rba-results-intro">Inference throughput on two DeepSeek models after combining LUMI with RBA. Percentages compare LUMI + RBA with LUMI alone.</p>
+
+    <figure class="rba-figure">
+      <figcaption>
+        <strong>DeepSeek V4.1 Flash</strong>
+        <span>GSQ-RCO IQ2_XXS &middot; 2.00 bpw &middot; 8,192 input tokens &middot; Apple M5 Max, 40-core GPU, 128 GiB</span>
+      </figcaption>
+      <svg class="rba-chart" viewBox="0 0 880 290" role="img" aria-label="DeepSeek V4.1 Flash on Apple M5 Max: prefill 584.68, 630.09 and 724.12 tok/s; decode 18.823, 19.571 and 22.470 tok/s for Strata v0.2.13, LUMI and LUMI + RBA" xmlns="http://www.w3.org/2000/svg"><style>.t-title{font:600 18px Inter,system-ui,sans-serif;fill:#161a21}.t-unit{font:400 12.5px Inter,system-ui,sans-serif;fill:#7b8493}.t-gain{font:700 20px Inter,system-ui,sans-serif;fill:#245a8c}.t-tick{font:400 11.5px Inter,system-ui,sans-serif;fill:#7b8493}.t-val{font:600 14px Inter,system-ui,sans-serif;fill:#4a5361}.t-val-strong{font:700 15px Inter,system-ui,sans-serif;fill:#245a8c}.t-cat{font:500 13px Inter,system-ui,sans-serif;fill:#4a5361}.t-cat-strong{font:700 13px Inter,system-ui,sans-serif;fill:#161a21}</style>
+<g transform="translate(0,0)">
+<text x="0" y="22" class="t-title">Prefill</text>
+<text x="0" y="44" class="t-unit">Throughput (tok/s)</text>
+<text x="400" y="24" text-anchor="end" class="t-gain">+14.9% vs LUMI</text>
+<text x="400" y="44" text-anchor="end" class="t-unit">1.15×</text>
+<line x1="44" x2="400" y1="250.0" y2="250.0" stroke="#e3e7ed" stroke-width="1"/>
+<text x="36" y="254.0" text-anchor="end" class="t-tick">0</text>
+<line x1="44" x2="400" y1="214.0" y2="214.0" stroke="#e3e7ed" stroke-width="1"/>
+<text x="36" y="218.0" text-anchor="end" class="t-tick">200</text>
+<line x1="44" x2="400" y1="178.0" y2="178.0" stroke="#e3e7ed" stroke-width="1"/>
+<text x="36" y="182.0" text-anchor="end" class="t-tick">400</text>
+<line x1="44" x2="400" y1="142.0" y2="142.0" stroke="#e3e7ed" stroke-width="1"/>
+<text x="36" y="146.0" text-anchor="end" class="t-tick">600</text>
+<line x1="44" x2="400" y1="106.0" y2="106.0" stroke="#e3e7ed" stroke-width="1"/>
+<text x="36" y="110.0" text-anchor="end" class="t-tick">800</text>
+<line x1="44" x2="400" y1="70.0" y2="70.0" stroke="#e3e7ed" stroke-width="1"/>
+<text x="36" y="74.0" text-anchor="end" class="t-tick">1,000</text>
+<rect x="70.1" y="144.8" width="66.5" height="105.2" rx="4" fill="#c3c9d3"/>
+<text x="103.3" y="136.8" text-anchor="middle" class="t-val">584.68</text>
+<text x="103.3" y="274" text-anchor="middle" class="t-cat">Strata v0.2.13</text>
+<rect x="188.8" y="136.6" width="66.5" height="113.4" rx="4" fill="#8aa7c4"/>
+<text x="222.0" y="128.6" text-anchor="middle" class="t-val">630.09</text>
+<text x="222.0" y="274" text-anchor="middle" class="t-cat">LUMI</text>
+<rect x="307.4" y="119.7" width="66.5" height="130.3" rx="4" fill="#245a8c"/>
+<text x="340.7" y="111.7" text-anchor="middle" class="t-val-strong">724.12</text>
+<text x="340.7" y="274" text-anchor="middle" class="t-cat-strong">LUMI + RBA</text>
+<line x1="44" x2="400" y1="250" y2="250" stroke="#7b8493" stroke-width="1.2"/>
+</g>
+<g transform="translate(480,0)">
+<text x="0" y="22" class="t-title">Decode</text>
+<text x="0" y="44" class="t-unit">Throughput (tok/s)</text>
+<text x="400" y="24" text-anchor="end" class="t-gain">+14.8% vs LUMI</text>
+<text x="400" y="44" text-anchor="end" class="t-unit">1.15×</text>
+<line x1="44" x2="400" y1="250.0" y2="250.0" stroke="#e3e7ed" stroke-width="1"/>
+<text x="36" y="254.0" text-anchor="end" class="t-tick">0</text>
+<line x1="44" x2="400" y1="190.0" y2="190.0" stroke="#e3e7ed" stroke-width="1"/>
+<text x="36" y="194.0" text-anchor="end" class="t-tick">10</text>
+<line x1="44" x2="400" y1="130.0" y2="130.0" stroke="#e3e7ed" stroke-width="1"/>
+<text x="36" y="134.0" text-anchor="end" class="t-tick">20</text>
+<line x1="44" x2="400" y1="70.0" y2="70.0" stroke="#e3e7ed" stroke-width="1"/>
+<text x="36" y="74.0" text-anchor="end" class="t-tick">30</text>
+<rect x="70.1" y="137.1" width="66.5" height="112.9" rx="4" fill="#c3c9d3"/>
+<text x="103.3" y="129.1" text-anchor="middle" class="t-val">18.823</text>
+<text x="103.3" y="274" text-anchor="middle" class="t-cat">Strata v0.2.13</text>
+<rect x="188.8" y="132.6" width="66.5" height="117.4" rx="4" fill="#8aa7c4"/>
+<text x="222.0" y="124.6" text-anchor="middle" class="t-val">19.571</text>
+<text x="222.0" y="274" text-anchor="middle" class="t-cat">LUMI</text>
+<rect x="307.4" y="115.2" width="66.5" height="134.8" rx="4" fill="#245a8c"/>
+<text x="340.7" y="107.2" text-anchor="middle" class="t-val-strong">22.470</text>
+<text x="340.7" y="274" text-anchor="middle" class="t-cat-strong">LUMI + RBA</text>
+<line x1="44" x2="400" y1="250" y2="250" stroke="#7b8493" stroke-width="1.2"/>
+</g>
+</svg>
+    </figure>
+
+    <figure class="rba-figure">
+      <figcaption>
+        <strong>DeepSeek V4 Pro</strong>
+        <span>Native checkpoint &middot; 8,192 input tokens &middot; 200 output tokens</span>
+      </figcaption>
+      <svg class="rba-chart" viewBox="0 0 880 290" role="img" aria-label="DeepSeek V4 Pro native checkpoint: 8K prefill 43.36 vs 85.35 tok/s; decode after 8K 1.522 vs 1.8639 tok/s for LUMI and LUMI + RBA" xmlns="http://www.w3.org/2000/svg"><style>.t-title{font:600 18px Inter,system-ui,sans-serif;fill:#161a21}.t-unit{font:400 12.5px Inter,system-ui,sans-serif;fill:#7b8493}.t-gain{font:700 20px Inter,system-ui,sans-serif;fill:#245a8c}.t-tick{font:400 11.5px Inter,system-ui,sans-serif;fill:#7b8493}.t-val{font:600 14px Inter,system-ui,sans-serif;fill:#4a5361}.t-val-strong{font:700 15px Inter,system-ui,sans-serif;fill:#245a8c}.t-cat{font:500 13px Inter,system-ui,sans-serif;fill:#4a5361}.t-cat-strong{font:700 13px Inter,system-ui,sans-serif;fill:#161a21}</style>
+<g transform="translate(0,0)">
+<text x="0" y="22" class="t-title">8K prefill</text>
+<text x="0" y="44" class="t-unit">Input speed (tok/s)</text>
+<text x="400" y="24" text-anchor="end" class="t-gain">+96.8%</text>
+<text x="400" y="44" text-anchor="end" class="t-unit">1.9684×</text>
+<line x1="44" x2="400" y1="250.0" y2="250.0" stroke="#e3e7ed" stroke-width="1"/>
+<text x="36" y="254.0" text-anchor="end" class="t-tick">0</text>
+<line x1="44" x2="400" y1="214.0" y2="214.0" stroke="#e3e7ed" stroke-width="1"/>
+<text x="36" y="218.0" text-anchor="end" class="t-tick">20</text>
+<line x1="44" x2="400" y1="178.0" y2="178.0" stroke="#e3e7ed" stroke-width="1"/>
+<text x="36" y="182.0" text-anchor="end" class="t-tick">40</text>
+<line x1="44" x2="400" y1="142.0" y2="142.0" stroke="#e3e7ed" stroke-width="1"/>
+<text x="36" y="146.0" text-anchor="end" class="t-tick">60</text>
+<line x1="44" x2="400" y1="106.0" y2="106.0" stroke="#e3e7ed" stroke-width="1"/>
+<text x="36" y="110.0" text-anchor="end" class="t-tick">80</text>
+<line x1="44" x2="400" y1="70.0" y2="70.0" stroke="#e3e7ed" stroke-width="1"/>
+<text x="36" y="74.0" text-anchor="end" class="t-tick">100</text>
+<rect x="94.0" y="172.0" width="78.0" height="78.0" rx="4" fill="#8aa7c4"/>
+<text x="133.0" y="164.0" text-anchor="middle" class="t-val">43.36</text>
+<text x="133.0" y="274" text-anchor="middle" class="t-cat">LUMI</text>
+<rect x="272.0" y="96.4" width="78.0" height="153.6" rx="4" fill="#245a8c"/>
+<text x="311.0" y="88.4" text-anchor="middle" class="t-val-strong">85.35</text>
+<text x="311.0" y="274" text-anchor="middle" class="t-cat-strong">LUMI + RBA</text>
+<line x1="44" x2="400" y1="250" y2="250" stroke="#7b8493" stroke-width="1.2"/>
+</g>
+<g transform="translate(480,0)">
+<text x="0" y="22" class="t-title">Decode after 8K</text>
+<text x="0" y="44" class="t-unit">Generation speed (tok/s)</text>
+<text x="400" y="24" text-anchor="end" class="t-gain">+22.5%</text>
+<text x="400" y="44" text-anchor="end" class="t-unit">1.2246×</text>
+<line x1="44" x2="400" y1="250.0" y2="250.0" stroke="#e3e7ed" stroke-width="1"/>
+<text x="36" y="254.0" text-anchor="end" class="t-tick">0</text>
+<line x1="44" x2="400" y1="214.0" y2="214.0" stroke="#e3e7ed" stroke-width="1"/>
+<text x="36" y="218.0" text-anchor="end" class="t-tick">0.5</text>
+<line x1="44" x2="400" y1="178.0" y2="178.0" stroke="#e3e7ed" stroke-width="1"/>
+<text x="36" y="182.0" text-anchor="end" class="t-tick">1</text>
+<line x1="44" x2="400" y1="142.0" y2="142.0" stroke="#e3e7ed" stroke-width="1"/>
+<text x="36" y="146.0" text-anchor="end" class="t-tick">1.5</text>
+<line x1="44" x2="400" y1="106.0" y2="106.0" stroke="#e3e7ed" stroke-width="1"/>
+<text x="36" y="110.0" text-anchor="end" class="t-tick">2</text>
+<line x1="44" x2="400" y1="70.0" y2="70.0" stroke="#e3e7ed" stroke-width="1"/>
+<text x="36" y="74.0" text-anchor="end" class="t-tick">2.5</text>
+<rect x="94.0" y="140.4" width="78.0" height="109.6" rx="4" fill="#8aa7c4"/>
+<text x="133.0" y="132.4" text-anchor="middle" class="t-val">1.522</text>
+<text x="133.0" y="274" text-anchor="middle" class="t-cat">LUMI</text>
+<rect x="272.0" y="115.8" width="78.0" height="134.2" rx="4" fill="#245a8c"/>
+<text x="311.0" y="107.8" text-anchor="middle" class="t-val-strong">1.8639</text>
+<text x="311.0" y="274" text-anchor="middle" class="t-cat-strong">LUMI + RBA</text>
+<line x1="44" x2="400" y1="250" y2="250" stroke="#7b8493" stroke-width="1.2"/>
+</g>
+</svg>
+    </figure>
   </div>
 </section>
 
