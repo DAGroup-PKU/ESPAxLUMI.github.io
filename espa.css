@@ -92,7 +92,7 @@ body {
 .hero h1 .title-method {
   margin-top: -.01em;
   font-size: var(--name-size);
-  background: linear-gradient(92deg, #1d3f66 8%, #2f6ea8 50%, #2a8a7a 92%);
+  background: linear-gradient(92deg, #23407a 6%, #2f6ea8 50%, #1f8fa6 94%);
   -webkit-background-clip: text;
   background-clip: text;
   color: transparent;
@@ -105,12 +105,12 @@ body {
   color: var(--ink-faint);
 }
 
-/* LUMI line: same script and size as the ESPA line; the teal-first gradient
-   tells the two full names apart. */
+/* ESPA's full name is in cool colours and LUMI's in warm ones, so the front
+   end and the backend read as two halves of one title. */
 .hero h1 .title-backend {
   margin-top: .06em;
   font-size: var(--name-size);
-  background: linear-gradient(92deg, #2a8a7a 8%, #2f6ea8 55%, #1d3f66 96%);
+  background: linear-gradient(92deg, #9e2f2a 6%, #cc5a26 50%, #d4861c 94%);
   -webkit-background-clip: text;
   background-clip: text;
   color: transparent;
@@ -146,7 +146,7 @@ body {
   text-transform: uppercase;
 }
 
-.role-backend .role-tag { color: #2a8a7a; }
+.role-backend .role-tag { color: #c0521f; }
 
 .role-name {
   font-family: var(--title-script);
