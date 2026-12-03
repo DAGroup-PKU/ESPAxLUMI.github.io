@@ -371,6 +371,7 @@ h2 {
 }
 
 .card-desc b { color: var(--ink-soft); font-weight: 500; }
+.card-desc code { font: 500 12px/1 "JetBrains Mono", monospace; color: var(--ink-soft); background: var(--card-hi); padding: 2px 5px; border-radius: 4px; }
 
 /* ---------- footer ---------- */
 

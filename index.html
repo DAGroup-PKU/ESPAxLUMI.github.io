@@ -8,7 +8,7 @@
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 <link href="https://fonts.googleapis.com/css2?family=Caveat:wght@500;600;700&family=Newsreader:ital,opsz,wght@0,6..72,400;0,6..72,500;0,6..72,600;1,6..72,400;1,6..72,500&family=Inter:wght@400;500;600;700&family=JetBrains+Mono:wght@400;500;600&display=swap" rel="stylesheet">
-<link rel="stylesheet" href="espa.css?v=espa4">
+<link rel="stylesheet" href="espa.css?v=espa5">
 </head>
 <body>
 
@@ -53,8 +53,8 @@
 <section class="wrap section" id="demos">
   <div class="h2row"><span class="h2num">02</span><h2>Use cases</h2></div>
   <p class="section-intro">
-    Recorded in the ESPA macOS app with an on-device model. Clips are sped up;
-    the speed badge on each card is real time divided by clip length.
+    Recorded in the ESPA macOS app with an on-device model; the last clip adds a Franka robot arm.
+    Clips are sped up: the speed badge on each card is real time divided by clip length.
   </p>
   <div class="grid">
 
@@ -65,23 +65,23 @@
         <span class="card-meta">10 s &middot; 2&times;</span>
       </div>
       <video muted loop playsinline controls preload="metadata">
-        <source src="assets/videos/use-cases/S01_choose_model.mp4#t=0.1" type="video/mp4">
+        <source src="assets/videos/use-cases/S01_choose_model.mp4?v=3#t=0.1" type="video/mp4">
       </video>
-      <p class="card-desc">Pick the model ESPA runs on your machine, here
-        <b>DeepSeek V4.1 Flash 763B (2-bit)</b> with local inference.</p>
+      <p class="card-desc">Pick the model ESPA runs on your Mac from a list of ten, including
+        DeepSeek V4 Pro 1.6T. These clips use <b>Qwen3.8 Flash-Next 177B (2-bit)</b>.</p>
     </article>
 
     <article class="card">
       <div class="card-head">
         <h3 class="card-title">Write an email locally</h3>
         <span class="card-capability">Local generation</span>
-        <span class="card-meta">11 s &middot; 6&times;</span>
+        <span class="card-meta">10 s &middot; 3&times;</span>
       </div>
       <video muted loop playsinline controls preload="metadata">
-        <source src="assets/videos/use-cases/S02_local_email.mp4#t=0.1" type="video/mp4">
+        <source src="assets/videos/use-cases/S02_local_email.mp4?v=3#t=0.1" type="video/mp4">
       </video>
       <p class="card-desc">Web Search off: the draft is written on-device and every entry in the
-        transfer log reads <b>Local</b>. 76 tokens at 15 tok/s.</p>
+        transfer log reads <b>Local</b>. 293 tokens at 90 tok/s.</p>
     </article>
 
     <article class="card">
@@ -91,10 +91,10 @@
         <span class="card-meta">9 s &middot; 2&times;</span>
       </div>
       <video muted loop playsinline controls preload="metadata">
-        <source src="assets/videos/use-cases/S03_daily_papers.mp4#t=0.1" type="video/mp4">
+        <source src="assets/videos/use-cases/S03_daily_papers.mp4?v=3#t=0.1" type="video/mp4">
       </video>
-      <p class="card-desc">With Web Search on, ESPA makes <b>one request and one response</b> and
-        returns three paper excerpts with their upvote counts.</p>
+      <p class="card-desc">With Web Search on, ESPA fetches the day's list and returns the
+        <b>top three papers of 2026-12-03</b> with summaries and upvote counts.</p>
     </article>
 
     <article class="card">
@@ -104,10 +104,10 @@
         <span class="card-meta">10 s &middot; 3&times;</span>
       </div>
       <video muted loop playsinline controls preload="metadata">
-        <source src="assets/videos/use-cases/S04_privacy.mp4#t=0.1" type="video/mp4">
+        <source src="assets/videos/use-cases/S04_privacy.mp4?v=3#t=0.1" type="video/mp4">
       </video>
-      <p class="card-desc">ESPA finds a phone number, an ID number and an API key in the message
-        and hides them. <b>All values shown are fictitious.</b></p>
+      <p class="card-desc">ESPA finds a phone number, an ID number and an API key and hides them,
+        in the message and in the model's reply. <b>All values shown are fictitious.</b></p>
     </article>
 
     <article class="card">
@@ -117,7 +117,7 @@
         <span class="card-meta">9 s &middot; close-up</span>
       </div>
       <video muted loop playsinline controls preload="metadata">
-        <source src="assets/videos/use-cases/S04b_sensitive_toggle_closeup.mp4#t=0.1" type="video/mp4">
+        <source src="assets/videos/use-cases/S04b_sensitive_toggle_closeup.mp4?v=3#t=0.1" type="video/mp4">
       </video>
       <p class="card-desc">Switch between <b>hidden</b> and <b>highlighted</b> views of the
         sensitive spans ESPA detected.</p>
@@ -127,13 +127,39 @@
       <div class="card-head">
         <h3 class="card-title">Write Python code locally</h3>
         <span class="card-capability">Local generation</span>
-        <span class="card-meta">10 s &middot; 8&times;</span>
+        <span class="card-meta">8 s &middot; 4&times;</span>
       </div>
       <video muted loop playsinline controls preload="metadata">
-        <source src="assets/videos/use-cases/S05_local_code.mp4#t=0.1" type="video/mp4">
+        <source src="assets/videos/use-cases/S05_local_code.mp4?v=3#t=0.1" type="video/mp4">
       </video>
       <p class="card-desc">A Python program generated entirely on-device:
-        <b>532 tokens at 14 tok/s</b>.</p>
+        <b>768 tokens at 91 tok/s</b>.</p>
+    </article>
+
+    <article class="card">
+      <div class="card-head">
+        <h3 class="card-title">Ask before running commands</h3>
+        <span class="card-capability">Permission control</span>
+        <span class="card-meta">8 s &middot; 10&times;</span>
+      </div>
+      <video muted loop playsinline controls preload="metadata">
+        <source src="assets/videos/use-cases/S06_run_permission.mp4?v=3#t=0.1" type="video/mp4">
+      </video>
+      <p class="card-desc">Before ESPA runs a terminal command on your Mac, it asks first. Here the
+        request to run <code>python3 busiest_day.py</code> is <b>cancelled</b>.</p>
+    </article>
+
+    <article class="card">
+      <div class="card-head">
+        <h3 class="card-title">Draw with a robot arm</h3>
+        <span class="card-capability">Robot control</span>
+        <span class="card-meta">17 s &middot; 30&times; time-lapse</span>
+      </div>
+      <video muted loop playsinline controls preload="metadata">
+        <source src="assets/videos/use-cases/S07_robot_drawing.mp4?v=3#t=0.1" type="video/mp4">
+      </video>
+      <p class="card-desc">ESPA sends a Little Prince line drawing to a Franka arm, which draws it on
+        a whiteboard. The opening interface is <b>an illustration</b>; the drawing is real footage.</p>
     </article>
 
   </div>
