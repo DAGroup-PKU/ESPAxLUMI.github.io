@@ -144,30 +144,34 @@ body {
 
 .role {
   flex: 1 1 0;
-  display: flex;
-  flex-direction: column;
+  display: grid;
+  /* Fixed name column, so ESPA and LUMI sit in the same spot in both cards. */
+  grid-template-columns: 92px 1fr;
   align-items: center;
-  gap: 6px;
-  padding: 16px 22px 18px;
-  text-align: center;
+  gap: 6px 12px;
+  padding: 13px 18px 14px;
+  text-align: left;
   background: rgba(255,255,255,.75);
   border: 1px solid var(--line);
   border-radius: var(--radius);
 }
 
 .role-tag {
+  grid-column: 1 / -1;
   color: var(--accent);
   font: 600 10px/1.2 "JetBrains Mono", monospace;
-  letter-spacing: .14em;
+  letter-spacing: .1em;
   text-transform: uppercase;
 }
 
 .role-backend .role-tag { color: #b4553f; }
 
+/* The name is centred in its column and vertically against the description. */
 .role-name {
+  justify-self: center;
   font-family: var(--title-script);
   font-weight: 700;
-  font-size: 34px;
+  font-size: 32px;
   line-height: 1;
   color: var(--ink);
 }
