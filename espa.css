@@ -237,6 +237,8 @@ body {
 .btn-emoji { font-size: 15px; line-height: 1; }
 .btn[aria-current="page"] { background: var(--accent-deep); border-color: var(--accent-deep); color: #fff; }
 .btn[aria-current="page"]:hover { background: #1c4a75; border-color: #1c4a75; color: #fff; }
+.btn-download { background: #0b7569; border-color: #0b7569; color: #fff; font-weight: 600; }
+.btn-download:hover { background: #085d54; border-color: #085d54; color: #fff; }
 
 /* ---------- sticky table of contents ---------- */
 
